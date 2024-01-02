@@ -1,4 +1,4 @@
-# # Welcome to the Micro:bit Mr. Oleg's wiki!
+#  Welcome to the Micro:bit Mr. Oleg's wiki!
 
 ![Tiny:bit](https://github.com/vanflek/microbit/blob/main/tinybit.jpg)
 
