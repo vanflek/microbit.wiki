@@ -2,7 +2,7 @@
 
 ![Tiny:bit](https://github.com/vanflek/microbit/blob/main/tinybit.jpg)
 
-How to Connect Tiny:bit to Your micro:bit Software
+[How to Connect Tiny:bit to Your micro:bit Software](https://github.com/vanflek/microbit/wiki/Conncetion)
 
 https://github.com/YahboomTechnology/Tiny-bitLib
 
