@@ -1,4 +1,4 @@
-Welcome to the microbit wiki!
+Welcome to the Micro:bit Mr. Oleg's wiki!
 
 
 https://github.com/YahboomTechnology/Tiny-bitLib
