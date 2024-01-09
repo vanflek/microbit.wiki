@@ -4,7 +4,7 @@ https://github.com/YahboomTechnology/Tiny-bitLib
 2. Click Exctantions
 ![Extension ](https://github.com/vanflek/microbit/blob/main/Extensions_Microbit.jpg)
 3. In search window paste link
-![/Extensions_Search](https://github.com/vanflek/microbit/blob/main/Extensions_Search.jpg)
+![/Extensions_Search](https://github.com/vanflek/microbit/blob/main/Picture/Extensions_Search.jpg)
 4. Press enter
 ![](https://github.com/vanflek/microbit/blob/main/Choosing_Tinybit.jpg)
 5.Check if all is good, you have Tiny:bit menu.
