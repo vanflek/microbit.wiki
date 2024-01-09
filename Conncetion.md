@@ -8,7 +8,7 @@ https://github.com/YahboomTechnology/Tiny-bitLib
 4. Press enter
 ![](https://github.com/vanflek/microbit/blob/main/Choosing_Tinybit.jpg)
 5.Check if all is good, you have Tiny:bit menu.
-![Checking_Tinybit](https://github.com/vanflek/microbit/blob/main/Chaking_Tinybit.jpg)
+![Checking_Tinybit](https://github.com/vanflek/microbit/blob/main/Picture/Chaking_Tinybit.jpg)
 # Congrats! You can start coding your Tiny:bit Smart Robot
 
 
