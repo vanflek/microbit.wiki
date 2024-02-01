@@ -1,1 +1,1 @@
-1. Open website [[microbit.org](https://microbit.org/)](microbit.org)
+1. Open website [(https://microbit.org/)](microbit.org)
