@@ -1,0 +1,1 @@
+1. Open website [microbit.org](microbit.org)
